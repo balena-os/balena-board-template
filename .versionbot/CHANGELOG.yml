@@ -1,4 +1,35 @@
 - commits:
+    - subject: Update layers/meta-balena to 1bd64da776ecd80a87e69dea03ab1c609d7346aa
+      hash: 0628c1ca017bfcb16a7b7ac14f099a7eba9b510e
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 1bd64da776ecd80a87e69dea03ab1c609d7346aa
+        changelog-entry: Update layers/meta-balena to 1bd64da776ecd80a87e69dea03ab1c609d7346aa
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "os-helpers-fs: Fix typo in luks_parts_postmount_assert"
+              hash: d58c4fffc6423873b3c01a0f196274715467381b
+              body: >
+                Right now the function defines _luks_part but later uses
+                _luks_parts.
+
+
+                This patch fixes the typo.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Michal Toman <michalt@balena.io>
+                signed-off-by: Michal Toman <michalt@balena.io>
+              author: Michal Toman
+              nested: []
+          version: meta-balena-9.4.1
+          title: ""
+          date: 2026-12-15T18:00:03.840Z
+  version: 9.4.1
+  title: ""
+  date: 2026-12-15T18:55:12.562Z
+- commits:
     - subject: Update contracts to ea82246373e4e759b2e04f2d0507205f22a6e999
       hash: 0baf5bc5c13ff58e25e125548fe8785f63bb2f63
       body: Update contracts

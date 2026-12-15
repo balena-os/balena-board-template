@@ -1,6 +1,21 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.4.1
+## (2026-12-15)
+
+
+<details>
+<summary> Update layers/meta-balena to 1bd64da776ecd80a87e69dea03ab1c609d7346aa [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.1
+> ### (2026-12-15)
+> 
+> * os-helpers-fs: Fix typo in luks_parts_postmount_assert [Michal Toman]
+> 
+
+</details>
+
 # v9.4.0+rev1
 ## (2026-12-15)
 
