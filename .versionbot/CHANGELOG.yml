@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone to 3af4fc878cefe4a963d7fc2a8187c21c64fd9c70
+      hash: 27428675e027a9040ef6e424c152115a22ba5592
+      body: Update product-os/flowzone
+      footer:
+        Changelog-entry: Update product-os/flowzone to 3af4fc878cefe4a963d7fc2a8187c21c64fd9c70
+        changelog-entry: Update product-os/flowzone to 3af4fc878cefe4a963d7fc2a8187c21c64fd9c70
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.4.4+rev2
+  title: ""
+  date: 2026-12-19T06:41:14.878Z
+- commits:
     - subject: Update balena-os/github-workflows to
         ed39d5fa46412e4bfee86c0cdedd1ef4e698b377
       hash: 1049b57f4745ad2c4f6bdf1f79d0f7c34d070ef5
