@@ -1,6 +1,11 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.4.4+rev3
+## (2026-12-19)
+
+* Update balena-os/github-workflows to v0.2.2 [balena-renovate[bot]]
+
 # v9.4.4+rev2
 ## (2026-12-19)
 

@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balena-os/github-workflows to v0.2.2
+      hash: 4d19ad22b83f2f2e79186b75e371462ef90928fb
+      body: Update balena-os/github-workflows
+      footer:
+        Changelog-entry: Update balena-os/github-workflows to v0.2.2
+        changelog-entry: Update balena-os/github-workflows to v0.2.2
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.4.4+rev3
+  title: ""
+  date: 2026-12-19T08:29:54.139Z
+- commits:
     - subject: Update product-os/flowzone to 3af4fc878cefe4a963d7fc2a8187c21c64fd9c70
       hash: 27428675e027a9040ef6e424c152115a22ba5592
       body: Update product-os/flowzone
