@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d
+      hash: e68b0596a36468d5a89ef4b75f08cad78bbc9300
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d
+        changelog-entry: Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: sanitize upgrade_available
+              hash: 4b32ddd4ae975ea8e7802215102e229cf718eccd
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+                signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+              author: Yann CARDAILLAC
+              nested: []
+          version: meta-balena-9.4.7
+          title: ""
+          date: 2026-12-23T11:13:34.705Z
+  version: 9.4.7
+  title: ""
+  date: 2026-12-23T12:51:45.202Z
+- commits:
     - subject: Update layers/meta-balena to cac0f39f8d2bc0cb22859786198a1f5caceb397b
       hash: 8839ec194c3d5a70b3819c735e578af4a9a89998
       body: Update layers/meta-balena
