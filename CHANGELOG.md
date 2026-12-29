@@ -1,6 +1,21 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.4.7+rev5
+## (2026-12-29)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166 [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.45.4
+> ### (2026-12-29)
+> 
+> * Update Lock file maintenance [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.4.7+rev4
 ## (2026-12-28)
 
