@@ -1,6 +1,11 @@
 # v2.105.10
 ## (2022-10-13)
 
+# v9.4.10+rev1
+## (2027-01-02)
+
+* Update product-os/flowzone to 6b0383557dc25b4cc20cdd684eda00621a263c97 [balena-renovate[bot]]
+
 # v9.4.10
 ## (2026-12-30)
 
